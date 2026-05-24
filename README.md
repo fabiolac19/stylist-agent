@@ -93,6 +93,18 @@ Analyze and save an item:
 python main.py analyze images/jacket.jpg --save
 ```
 
+Analyze every supported image in a folder:
+
+```bash
+python main.py analyze images --all
+```
+
+Analyze and save every supported image in a folder:
+
+```bash
+python main.py analyze images --all --save
+```
+
 View wardrobe:
 
 ```bash
